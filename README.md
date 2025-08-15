@@ -2,17 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome:Vinícius do Amaral Fonseca Filho
+Matricula: 789221
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Resultado da inspeção](images/resultado_da_inspecao.png)
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
-
+![Tela do Replit](images/replit.png)
 
 ## Orientações sobre Linguagem MarkDown
 
